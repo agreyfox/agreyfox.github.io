@@ -16,7 +16,7 @@
 <body>
   <h1>隐私政策（安脉 / Anmai）</h1>
   <p>
-    <strong>生效日期</strong>：2026 年 11 月 19 日<br>
+    <strong>生效日期</strong>：2026 年 11 月 19 日（<strong>最近修订</strong>：2026 年 12 月 24 日）<br>
     <strong>App Store (iOS) 开发者</strong>：qing liu（联系邮箱：<a href="mailto:18917636036@189.cn">18917636036@189.cn</a>）<br>
     <strong>Google Play (Android) 开发者</strong>：上海恩卓信息科技有限公司（联系邮箱：<a href="mailto:18901882538@189.cn">18901882538@189.cn</a>）
   </p>
@@ -30,6 +30,7 @@
     <li><strong>账户信息</strong>：您的电子邮箱地址与昵称/头像（可选），用于注册登录、身份验证、密码找回与多端同步。</li>
     <li><strong>您主动录入的健康与笔记数据</strong>：血压测量记录（收缩压、舒张压、脉搏、时间与自定义标签）、健康笔记、图片与化验单/体检单结构化记录，以及您主动加入的「脉圈」共享数据与消息附件。所有传输全程使用 HTTPS/TLS 加密，托管于加密数据库与对象存储服务。</li>
     <li><strong>Apple 健康（HealthKit，仅 iOS 可选）</strong>：仅在您明确授权后，按您的操作读取或写入血压/心率等体征数据。我们不会将 HealthKit 数据用于广告、营销或出售给任何第三方。</li>
+    <li><strong>Android Health Connect（仅 Android 可选）</strong>：仅在您明确授权后，按您的操作读取或同步血压、心率、步数、睡眠、血氧、体重等健康与穿戴体征数据。我们严格遵守 Google Play Health Connect 权限政策及「限制使用（Limited Use）」要求，绝不会将 Health Connect 数据用于广告、营销或出售/转交给数据代理商。</li>
     <li><strong>AI 化验单识别（可选）</strong>：该功能采用用户自带 API Key（BYOK）模式。您的 API Key 仅存储在您的设备本地，只有当您主动发起识别时，所选化验单图片/PDF 才会直接发送至您自行选择的 AI 服务商进行文字提取。</li>
   </ul>
 
@@ -37,28 +38,40 @@
   <ul>
     <li><strong>相机与相册</strong>：仅用于拍摄或选择头像、健康笔记插图及化验单/体检报告，以及将您选择的副本保存到相册。</li>
     <li><strong>通知</strong>：仅在您主动开启测量提醒或收到新消息时向您展示提醒。</li>
-    <li><strong>蓝牙（可选）</strong>：仅在您主动使用附近设备测试功能时用于本地发现，不广播个人账号信息。</li>
+    <li><strong>蓝牙（可选）</strong>：仅在您主动使用附近设备传输功能时用于本地设备发现与点对点加密传输，不广播个人账号信息。</li>
   </ul>
 
   <h2>3. 信息共享、广告与追踪</h2>
   <p>我们<strong>不投放第三方广告</strong>，<strong>不出售或出租您的个人与健康数据</strong>，也不使用跨应用广告追踪 SDK（IDFA/GAID）。除您主动授权共享给指定家人/脉圈成员的数据外，其他用户无法查看您的私人健康记录。</p>
 
-  <h2>4. 数据导出与账户删除</h2>
+  <h2>4. 数据保留政策与删除机制</h2>
+  <p>我们仅在实现本政策所述功能及履行法律义务所需的最短期限内保留您的个人与健康数据，具体保留期限与清理方式如下：</p>
+  <ul>
+    <li><strong>账户信息、血压测量记录、健康笔记、化验单/体检单结构化记录及个人附件</strong>：在您的账户存续期间持续保留，以便支持跨端同步与长期趋势查看；您可随时手动删除单条记录，相关内容将在删除后立即从您的账户视图中移除并按系统流程清理。</li>
+    <li><strong>穿戴与平台健康数据（Apple HealthKit / Android Health Connect，均可选）</strong>：导入至应用内的体征记录遵循与手动健康记录相同的保留与删除规则；如您在系统设置中撤回授权，应用将立即停止继续读取或同步新数据。</li>
+    <li><strong>脉圈/家人消息与私有附件</strong>：按消息或会话的保留策略保存（默认保留 <strong>24 小时</strong>，也可按选项设置为 <strong>30 天</strong>、阅后即焚或手动设为永久保留直至您主动删除/粉碎）。到期或被用户手动粉碎后，服务端将同步物理删除对应的数据库记录与私有云存储对象，<strong>不可恢复</strong>。</li>
+    <li><strong>个人数据导出包</strong>：您在「数据与隐私」中生成的临时数据导出文件仅保留 <strong>24 小时</strong>，到期后自动失效并清除。</li>
+    <li><strong>附近蓝牙传输（可选）</strong>：仅用于设备间的本地临时点对点传输，不会自动上传至云端服务器（除非您主动将其保存或分享至您的账户中）。</li>
+    <li><strong>AI 化验单识别（BYOK，可选）</strong>：您填写的 API Key 仅保存在设备本地（可在应用内随时清除，或卸载应用后随本地数据一并清除）；安脉服务器不存储、不保留您直接发送给自选 AI 服务商的图片或 PDF。</li>
+    <li><strong>基础运维与安全日志</strong>：为保障服务稳定、排查故障与防止滥用，系统仅保留最短必要周期的技术日志，并由自动化策略定期轮转清除。</li>
+  </ul>
+
+  <h2>5. 数据导出与账户删除</h2>
   <p>您可随时在应用内 <strong>「我的账户 → 数据与隐私」</strong> 中：</p>
   <ul>
     <li>一键导出您的全部个人健康记录与笔记数据；</li>
-    <li>提交<strong>永久删除账户</strong>申请（包含 7 天冷静撤销期；期满后将永久清除您的账户、血压记录、健康笔记与个人附件，无法恢复）。</li>
+    <li>提交<strong>永久删除账户</strong>申请（包含 <strong>7 天</strong> 冷静撤销期；期满后将永久清除您的账户、血压记录、健康笔记、化验单记录及个人附件，不可恢复）。</li>
   </ul>
   <p>如您无法登录应用并需要人工协助删除账户，请发送邮件至上述对应平台联系邮箱，我们将在 7 个工作日内处理。</p>
 
-  <h2>5. 未成年人保护</h2>
+  <h2>6. 未成年人保护</h2>
   <p>安脉面向 18 周岁及以上的成年用户，不面向儿童提供服务。</p>
 
   <hr>
 
   <h1>Privacy Policy · Anmai (安脉)</h1>
   <p>
-    <strong>Effective Date</strong>: November 19, 2026<br>
+    <strong>Effective Date</strong>: November 19, 2026 (<strong>Last Updated</strong>: December 24, 2026)<br>
     <strong>App Store (iOS) Publisher</strong>: qing liu (<a href="mailto:18917636036@189.cn">18917636036@189.cn</a>)<br>
     <strong>Google Play (Android) Publisher</strong>: Shanghai Enzhuo Information Technology Co., Ltd. (<a href="mailto:18901882538@189.cn">18901882538@189.cn</a>)
   </p>
@@ -72,16 +85,30 @@
     <li><strong>Account Information</strong>: Email address, optional display name and avatar, used solely for authentication, account recovery, and syncing your own records across your devices.</li>
     <li><strong>User-Entered Health &amp; Note Records</strong>: Blood pressure readings (systolic, diastolic, pulse, timestamps, tags), health notes, images, structured lab/exam entries, and messages/attachments you choose to exchange in your private circles. All data in transit is encrypted via HTTPS/TLS.</li>
     <li><strong>Apple HealthKit (iOS, Optional)</strong>: Accessed only with your explicit system permission to sync blood pressure/heart rate records. HealthKit data is never used for advertising, marketing, or data brokering.</li>
+    <li><strong>Android Health Connect (Android, Optional)</strong>: Accessed only with your explicit system permission to read or sync vitals such as blood pressure, heart rate, steps, sleep, blood oxygen, and weight. Our use of information received from Health Connect adheres to the Google Play Health Connect Permissions Policy, including the Limited Use requirements; it is never used for advertising, marketing, or sold/transferred to data brokers.</li>
     <li><strong>Optional AI Lab Extraction (BYOK)</strong>: Your API key is stored locally on your device. Selected images or PDFs are transmitted to the AI provider you explicitly choose only when you initiate extraction.</li>
+    <li><strong>Optional Permissions (Camera, Photos, Notifications, Bluetooth)</strong>: Camera and photo library are used only to capture/pick avatars, note images, and lab reports or save selected copies. Notifications are shown only for reminders you enable or incoming messages. Bluetooth is used solely for local device discovery and encrypted peer-to-peer nearby transfers without broadcasting personal account details.</li>
   </ul>
 
   <h2>2. No Ads, No Selling, No Tracking</h2>
   <p>Anmai contains <strong>no third-party ads</strong>, does <strong>not sell</strong> personal or health data, and does <strong>not track</strong> users across apps or websites.</p>
 
-  <h2>3. Data Export &amp; Account Deletion</h2>
-  <p>Inside the app, open <strong>Profile → Data &amp; Privacy</strong> at any time to export your personal data or request permanent account deletion (with a 7-day grace period, after which your account, health records, notes, and personal files are permanently erased). You may also request deletion via email at the contact addresses listed above.</p>
+  <h2>3. Data Retention Policy</h2>
+  <p>We retain personal and health data only for as long as necessary to provide the features you use and comply with legal obligations:</p>
+  <ul>
+    <li><strong>Account info, blood pressure readings, health notes, lab/exam entries &amp; personal attachments</strong>: Retained while your account remains active to support multi-device sync and historical trend review. Individual records are removed upon manual deletion by you.</li>
+    <li><strong>Wearable &amp; platform health data (Apple HealthKit / Android Health Connect, optional)</strong>: Imported records follow the same retention and deletion rules as user-entered health records. Revoking system permission immediately stops any further reading or syncing.</li>
+    <li><strong>Private circle / family chat messages &amp; private attachments</strong>: Retained according to the message or session retention rule (default <strong>24 hours</strong>, optional <strong>30 days</strong>, read-once, or permanent until manually deleted or shredded). Once expired or manually shredded, database records and their private cloud storage objects are physically deleted and cannot be recovered.</li>
+    <li><strong>Personal data export packages</strong>: Temporary export archives generated from Data &amp; Privacy expire and are automatically deleted after <strong>24 hours</strong>.</li>
+    <li><strong>Nearby Bluetooth transfers (optional)</strong>: Ephemeral local peer-to-peer transfers only; they are not uploaded to cloud servers unless you explicitly save or share them in your account.</li>
+    <li><strong>Optional AI lab extraction (BYOK)</strong>: API keys are stored solely on your local device (removed when cleared or when the app is uninstalled). Anmai servers do not store or retain images or PDFs sent directly to your chosen AI provider.</li>
+    <li><strong>Basic security &amp; operational logs</strong>: Minimal technical logs are retained only for the shortest period needed for security, abuse prevention, and diagnostics, and are automatically rotated and deleted.</li>
+  </ul>
 
-  <h2>4. Children</h2>
+  <h2>4. Data Export &amp; Account Deletion</h2>
+  <p>Inside the app, open <strong>Profile → Data &amp; Privacy</strong> at any time to export your personal data or request permanent account deletion (with a <strong>7-day</strong> grace period, after which your account, health records, notes, lab records, and all personal files are permanently and irreversibly erased). If you cannot sign in, you may also request manual deletion via email at the contact addresses listed above, which we will process within <strong>7 business days</strong>.</p>
+
+  <h2>5. Children</h2>
   <p>Anmai is intended for adults aged 18 and older and is not directed at children.</p>
 </body>
 </html>
